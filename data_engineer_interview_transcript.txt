@@ -1,0 +1,48 @@
+Data Engineer Interview Transcript
+
+Interviewer: Hi, can you introduce yourself?
+Candidate: Hi, I am a Data Engineer with 4 years of experience working on data pipelines, ETL processes, and big data technologies such as Hadoop and Spark. I have hands-on experience with SQL, Python, and cloud platforms like AWS.
+
+Interviewer: What is a Data Engineer responsible for?
+Candidate: A Data Engineer is responsible for building, maintaining, and optimizing data pipelines and infrastructure. They ensure data is available, reliable, and efficient for analysis.
+
+Interviewer: What is ETL?
+Candidate: ETL stands for Extract, Transform, Load. It is the process of extracting data from sources, transforming it into a usable format, and loading it into a data warehouse or database.
+
+Interviewer: Difference between ETL and ELT?
+Candidate: ETL transforms data before loading, whereas ELT loads raw data first and transforms it later in the data warehouse.
+
+Interviewer: What are common data storage solutions?
+Candidate: Data warehouses (e.g., Snowflake, Redshift), data lakes (e.g., S3), and relational databases (MySQL, PostgreSQL).
+
+Interviewer: What is Apache Spark?
+Candidate: Apache Spark is a distributed data processing framework used for large-scale data processing with high speed and in-memory computation.
+
+Interviewer: Explain partitioning.
+Candidate: Partitioning divides data into smaller chunks to improve query performance and scalability.
+
+Interviewer: What is indexing?
+Candidate: Indexing improves query performance by allowing faster lookup of records.
+
+Interviewer: What is a data pipeline?
+Candidate: A data pipeline is a set of processes that move data from source to destination, often including transformations.
+
+Interviewer: How do you ensure data quality?
+Candidate: By implementing validation checks, monitoring, logging, and handling missing or inconsistent data.
+
+Interviewer: How do you handle large datasets?
+Candidate: By using distributed systems like Hadoop or Spark, optimizing queries, and using partitioning and parallel processing.
+
+Interviewer: What is a data warehouse?
+Candidate: A data warehouse is a centralized repository for storing structured data optimized for analytics.
+
+Interviewer: What tools have you used?
+Candidate: SQL, Python, Spark, Airflow, AWS S3, Redshift.
+
+Interviewer: How do you monitor pipelines?
+Candidate: Using tools like Apache Airflow, logging systems, and alerts.
+
+Interviewer: Tell me about a challenging project.
+Candidate: I improved pipeline performance by introducing partitioning and caching, reducing execution time by 30%.
+
+End of Transcript
